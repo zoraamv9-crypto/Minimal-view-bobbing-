@@ -1,6 +1,6 @@
 {
   "required": true,
-  "minVersion": "0.7.11",
+  "minVersion": "0.7.5",
   "package": "com.example.minimalbob.mixins",
   "refmap": "mixins.minimalviewbobbing.refmap.json",
   "compatibilityLevel": "JAVA_8",
